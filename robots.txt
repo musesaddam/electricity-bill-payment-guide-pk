@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://musesaddam.github.io/electricity-bill-payment-guide-pk/sitemap.xml
